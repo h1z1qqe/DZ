@@ -1,0 +1,1 @@
+﻿Start-Process notepad.exe -ArgumentList '"D:\TOOLS\work\lab46\Задание 1.txt"'
